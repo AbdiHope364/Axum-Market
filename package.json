@@ -40,5 +40,8 @@
     "esbuild@0.28.2": true,
     "prisma@5.22.0": true,
     "sharp@0.33.5": true
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
   }
 }
